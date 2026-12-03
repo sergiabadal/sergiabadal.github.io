@@ -41,6 +41,7 @@ link_url: /recruitment
 - Ester Fernández (MSc, Fall '26)
 - Carles Aguilera (MSc, Fall '26)
 - Àlex Navarro (MSc, Fall '26)
+- Aniol Anglada (MSc, Fall '26)
 - Jin Ziyi (BSc, Fall '26)
 - Antoine Quetineau (BSc, Fall '26)
 

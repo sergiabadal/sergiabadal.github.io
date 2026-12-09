@@ -43,6 +43,8 @@ S. Abadal, I. Llatser, A. Mestres, H. Lee, E. Alarcón and A. Cabellos-Aparicio,
 <br/><br/>
 ### <a name="pre"></a> Pre-prints
 
+M. Fernández, R. S. Sarkar, S. Rodrigo, C. G. Almudéver, S. Abadal, E. Alarcón, <strong>"Resource-Aware Optimization for Heralded GKP State Generators,"</strong> 2026. <strong><a href="https://arxiv.org/pdf/2612.10889">[PDF]</a></strong>
+
 R. S. Sarkar, R. Bhattacharjee, E. F. Combarro, M. Grossi, L. Pira, C. G. Almudéver, S. Abadal, E. Alarcón, <strong>"Weighted Quantum Signal Processing: Low-Depth Polynomial Approximation with Applications to Kolmogorov-Arnold Networks,"</strong> 2026. <strong><a href="https://arxiv.org/pdf/2609.21567">[PDF]</a></strong>
 
 P. Escofet, A. Semenov, N. Murphy, E. Blokhina, C. G. Almudéver, S. Abadal, E. Alarcón,	<strong>"Transversal Gates and Magic State Distillation in an Optimally Synthesized Spin-Qubit Shuttling Bus,"</strong> 2026. <strong><a href="https://arxiv.org/pdf/2609.02641">[PDF]</a></strong>
